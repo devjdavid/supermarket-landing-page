@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Supermercado La Economía - Productos básicos al mejor precio">
+    <title>Supermercado La Economía</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Supermercado La Economía</h1>
+
+        <nav>
+            <a href="#productos">Productos</a>
+            <a href="#precios">Precios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Productos -->
+        <section id="productos">
+            <h2>Productos</h2>
+
+            <ul id="lista-productos">
+                <li>Arroz</li>
+                <li>Leche</li>
+                <li>Pan</li>
+                <li>Huevos</li>
+            </ul>
+
+            <div class="imagenes-productos">
+                <img src="arroz.jpg" alt="Arroz">
+                <img src="leche.jpg" alt="Leche">
+            </div>
+
+            <button id="btn-oferta">Ver oferta especial</button>
+        </section>
+
+        <!-- Precios -->
+        <section id="precios">
+            <h2>Precios</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio ($)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arroz</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Leche</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Pan</td>
+                        <td>1.5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form id="formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" placeholder="Correo" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Supermercado La Economía</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
